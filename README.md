@@ -1,10 +1,12 @@
 # Hi there 👋 I'm Shayan
 
 ## 🚀 Who I Am
-I'm a final-year Computer Science student and a MERN Stack Developer from Pakistan.  
+I'm a MERN Stack Developer from Pakistan.  
 I enjoy building scalable web applications and exploring modern technologies in AI/ML and cloud-based systems.
 
 ---
+
+👯 I’m looking to collaborate on web development and AI-based projects
 
 ## 💻 What I'm Currently Working On
 - Building full-stack applications using the MERN Stack  
@@ -28,8 +30,8 @@ I enjoy building scalable web applications and exploring modern technologies in 
 ---
 
 ## 📫 How to Reach Me
-- GitHub: [your-github-link ](https://github.com/Shayan121363) 
-- LinkedIn: [your-linkedin-link ](https://www.linkedin.com/in/shayan-ahmed-3762782aa/) 
+- GitHub: https://github.com/Shayan121363 
+- LinkedIn: https://www.linkedin.com/in/shayan-ahmed-3762782aa/
 - Email: ahmedshayan440@gmail.com 
 
 ---
