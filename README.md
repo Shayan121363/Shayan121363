@@ -10,22 +10,21 @@
 <br/>
 
 <a href="https://www.fusst.edu.pk/"><img src="https://img.shields.io/badge/Education-BS%20Computer%20Science-312e81?style=flat-square&logo=academia&logoColor=white" alt="BS Computer Science"/></a>
-<a href="https://www.ielts.org/"><img src="https://img.shields.io/badge/IELTS-7.5-4338ca?style=flat-square&logo=google-scholar&logoColor=white" alt="IELTS 7.5"/></a>
 <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-5b21b6?style=flat-square&logo=python&logoColor=white" alt="AI ML Focus"/>
 <img src="https://img.shields.io/badge/Location-Rawalpindi%2C%20Pakistan-3730a3?style=flat-square&logo=googlemaps&logoColor=white" alt="Pakistan"/>
 
 <br/><br/>
 
-<a href="https://github.com/"><img src="https://img.shields.io/badge/Portfolio-Explore%20Projects-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-4f46e5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-312e81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/Shayan121363"><img src="https://img.shields.io/badge/Portfolio-Explore%20Projects-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shayan-ahmed-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ahmedshayan440@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-4f46e5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/Shayan121363"><img src="https://img.shields.io/badge/GitHub-Follow-312e81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=5b21b6&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&color=4338ca&label=Followers&logo=github" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=flat-square&color=6d28d9&label=Stars&logo=github" alt="GitHub stars"/>
+<img src="https://komarev.com/ghpvc/?username=Shayan121363&style=flat-square&color=5b21b6&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/Shayan121363?style=flat-square&color=4338ca&label=Followers&logo=github" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/Shayan121363?style=flat-square&color=6d28d9&label=Stars&logo=github" alt="GitHub stars"/>
 
 </div>
 
@@ -67,7 +66,7 @@ My engineering approach combines strong software development fundamentals with a
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,mongodb,postgres,mysql,redis&theme=dark" alt="Node.js, Express, FastAPI, Flask, MongoDB, PostgreSQL, MySQL, Redis"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres&theme=dark" alt="Node.js, Express, FastAPI, MongoDB, PostgreSQL"/>
 </p>
 
 ### AI / ML & Data
@@ -79,7 +78,7 @@ My engineering approach combines strong software development fundamentals with a
 ### Cloud, DevOps & Tooling
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,azure,postman,vscode&theme=dark" alt="Git, GitHub, Docker, Kubernetes, Linux, Azure, Postman, VS Code"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,postman,vscode&theme=dark" alt="Git, GitHub, Docker, Kubernetes, Postman, VS Code"/>
 </p>
 
 **Additional technologies:** Pandas · NumPy · XGBoost · SHAP · LangChain · LangGraph · ChromaDB · FAISS · BM25 · JWT · bcrypt · WebSockets · REST APIs · ARIMA
@@ -126,7 +125,7 @@ FraudShield integrates XGBoost classification, autoencoder-based anomaly scoring
 | **Performance** | XGBoost ROC-AUC: 76.71%; XGBoost PR-AUC: 11.57%; ensemble PR-AUC: 10.30% |
 | **Security** | Risk-oriented explanations, auditable investigation workflows, API-based access |
 | **Impact** | Supports transaction risk scoring, anomaly investigation, and explainable fraud analysis |
-| **Repository** | [View FraudShield](https://github.com/YOUR_GITHUB_USERNAME/FraudShield) |
+| **Repository** | [View FraudShield](https://github.com/Shayan121363/FraudShield) |
 
 **Core engineering components**
 
@@ -166,7 +165,7 @@ The system uses modular agent responsibilities to separate task planning, retrie
 | **Performance** | Designed around modular retrieval, validation, and workflow evaluation; benchmark figures not published |
 | **Security** | API-based integrations, controlled tool workflows, environment-based secret management |
 | **Impact** | Demonstrates coordinated AI workflows for business analytics and information retrieval |
-| **Repository** | [View AI Analytics Hub](https://github.com/YOUR_GITHUB_USERNAME/AI-Analytics-Hub) |
+| **Repository** | [View AI Analytics Hub](https://github.com/Shayan121363/AI-Analytics-Hub) |
 
 **Core engineering components**
 
@@ -204,7 +203,7 @@ The project demonstrates full-stack application development, user-oriented inter
 | **Performance** | Performance benchmarks not published |
 | **Security** | Backend validation and authentication controls where implemented |
 | **Impact** | Demonstrates end-to-end software engineering and practical CRUD workflows |
-| **Repository** | [View Task Flow Pro](https://github.com/YOUR_GITHUB_USERNAME/Task-Flow-Pro) |
+| **Repository** | [View Task Flow Pro](https://github.com/Shayan121363/Task-Flow-Pro) |
 
 **Core engineering components**
 
@@ -240,7 +239,7 @@ ShopHub represents practical experience building a web application across fronte
 | **Performance** | Production performance benchmarks not published |
 | **Security** | JWT-based authentication and bcrypt password hashing where implemented |
 | **Impact** | Demonstrates integration of user authentication, product workflows, and database-backed services |
-| **Repository** | [View ShopHub](https://github.com/YOUR_GITHUB_USERNAME/ShopHub) |
+| **Repository** | [View ShopHub](https://github.com/Shayan121363/ShopHub) |
 
 **Core engineering components**
 
@@ -277,7 +276,7 @@ The project combines web application development with an AI API to support docum
 | **Performance** | Formal benchmark figures not published |
 | **Security** | Authentication integration through Clerk; additional controls depend on implementation |
 | **Impact** | Demonstrates the integration of AI capabilities into a full-stack business application |
-| **Repository** | [View InvoiceAI](https://github.com/YOUR_GITHUB_USERNAME/InvoiceAI) |
+| **Repository** | [View InvoiceAI](https://github.com/Shayan121363/InvoiceAI) |
 
 **Core engineering components**
 
@@ -313,7 +312,7 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 | **Performance** | Accuracy and throughput benchmarks not published |
 | **Security** | Biometric data handling requires appropriate consent, access controls, and retention policies |
 | **Impact** | Demonstrates practical computer vision integration in an attendance-oriented use case |
-| **Repository** | [View Face Attendance](https://github.com/YOUR_GITHUB_USERNAME/Face-Attendance) |
+| **Repository** | [View Face Attendance](https://github.com/Shayan121363/Face-Attendance) |
 
 **Core engineering components**
 
@@ -373,8 +372,7 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 | Recognition | Details |
 |:---|:---|
-| **Alibaba Cloud AI Hackathon Pakistan 2026** | Certificate of Participation; team project AUTOFTE |
-| **Regional Technical Evaluation** | AUTOFTE presented at NASTP Karachi, 3 October 2026 |
+| **Alibaba Cloud AI Hackathon Pakistan 2026** | Certificate of Participation; solo project AI FraudShield |
 | **AI/ML Project Development** | Built FraudShield, an explainable fraud detection prototype combining supervised and anomaly-based scoring |
 | **Multi-Agent AI Engineering** | Developed modular AI Analytics Hub workflows with LangChain and LangGraph |
 | **Full Stack Development** | Delivered web development projects spanning React, Node.js, Express, and MongoDB |
@@ -384,27 +382,7 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 ---
 
-## 07. Certifications
 
-### AWS
-
-<a href="https://aws.amazon.com/certification/"><img src="https://img.shields.io/badge/AWS-Certifications%20%26%20Learning-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS learning resources"/></a>
-
-*No AWS certification is claimed here.*
-
-### Oracle
-
-<a href="https://education.oracle.com/"><img src="https://img.shields.io/badge/Oracle-Learning%20Resources-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle learning resources"/></a>
-
-*No Oracle certification is claimed here.*
-
-### NPTEL
-
-<a href="https://nptel.ac.in/"><img src="https://img.shields.io/badge/NPTEL-Course%20Catalog-312e81?style=flat-square" alt="NPTEL course catalog"/></a>
-
-*No NPTEL certification is claimed here.*
-
-### Cisco
 
 <a href="https://www.netacad.com/"><img src="https://img.shields.io/badge/Cisco%20Networking%20Academy-Learning%20Resources-049fd9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Networking Academy"/></a>
 
@@ -419,19 +397,7 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 ---
 
-## 08. Coding Profiles
 
-<div align="center">
-
-<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-
-<a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GeeksforGeeks-Data%20Structures%20%26%20Algorithms-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
-
-<a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-Coding%20Practice-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"/></a>
-
-<a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
-
-</div>
 
 ---
 
@@ -439,17 +405,17 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=818CF8&text_color=C9D1D9&ring_color=8B5CF6&include_all_commits=true" alt="GitHub statistics"/>
+<a href="https://github.com/Shayan121363">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shayan121363&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=818CF8&text_color=C9D1D9&ring_color=8B5CF6&include_all_commits=true" alt="GitHub statistics"/>
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used programming languages"/>
+<a href="https://github.com/Shayan121363">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shayan121363&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used programming languages"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+<a href="https://github.com/Shayan121363">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Shayan121363&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 </a>
 
 </div>
@@ -460,7 +426,7 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=discord&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" alt="GitHub profile trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Shayan121363&theme=discord&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" alt="GitHub profile trophies"/>
 
 </div>
 
@@ -470,8 +436,8 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=A78BFA&line=6366F1&point=C4B5FD&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
+<a href="https://github.com/Shayan121363">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shayan121363&bg_color=0D1117&color=A78BFA&line=6366F1&point=C4B5FD&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
 </a>
 
 </div>
@@ -482,7 +448,7 @@ The system uses MediaPipe facial landmarks to support experimentation with face-
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+<img src="https://github.com/Shayan121363/Shayan121363/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
 
 </div>
 
@@ -536,13 +502,13 @@ open_to:
 
 <br/>
 
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Gmail-Professional%20Inquiries-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:ahmedshayan440@gmail.com"><img src="https://img.shields.io/badge/Gmail-Professional%20Inquiries-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/shayan-ahmed-dev/"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Projects%20%26%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/Shayan121363"><img src="https://img.shields.io/badge/GitHub-Projects%20%26%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/Portfolio-Engineering%20Projects-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/Shayan121363"><img src="https://img.shields.io/badge/Portfolio-Engineering%20Projects-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 
